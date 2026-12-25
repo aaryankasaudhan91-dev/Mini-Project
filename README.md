@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="Grand Horizon: Hotel system for room booking, room service and one final bill." width="100%" />
+</p>
+
 # Grand Horizon — Hotel Management System (HMS)
 
 A full-stack, multi-tenant Hotel Management System engineered with Node.js, Express, PostgreSQL, and a vanilla JavaScript single-page application bundled with Vite. Built with enterprise-grade isolation, date-aware availability calculation, race-condition protected bookings, guest dining/services ordering, and unified checkout billing.
